@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -11,11 +10,12 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #fffefd8e;
+    background: #fffefd;
     color: #252238;
     line-height: 1.7;
 }
 
+/* Navbar */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -25,7 +25,7 @@ body {
     box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
     position: sticky;
     top: 0;
-    
+    z-index: 1000;
 }
 
 .logo h1 {
@@ -33,40 +33,26 @@ body {
     font-weight: 800;
 }
 
-
 .features {
     display: flex;
-    gap: 35px;
+    gap: 25px;
 }
 
 .navButton {
     background: #7950d9;
     color: white;
-    border: none;
-    padding: 15px 28px;
+    padding: 12px 24px;
     border-radius: 8px;
     font-size: 15px;
     font-weight: 700;
-    cursor: pointer;
-    transition: 0.3s;
     text-decoration: none;
+    transition: 0.3s;
 }
 
 .navButton:hover {
-    color: #7950d9;
+    background: #6037bd;
 }
 
-section {
-    padding: 90px 10%;
-    border: none !important;
-}
-
-section h2 {
-    font-size: 32px;
-    line-height: 1.3;
-    margin-bottom: 18px;
-    color: #252238;
-}
 
 button {
     background: #7950d9;
@@ -77,22 +63,82 @@ button {
     font-size: 15px;
     font-weight: 700;
     cursor: pointer;
+    margin-top: 15px;
     transition: 0.3s;
 }
 
 button:hover {
     background: #6037bd;
     box-shadow: 0 8px 20px rgba(121, 80, 217, 0.2);
-
 }
 
 
-#why {
-    background-color: #ffffff;
+section {
+    padding: 80px 10%;
+    border: none !important;
+}
+
+section:nth-child(even) {
+    background: #f8f7fc;
+}
+
+section h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    color: #252238;
+}
+
+section h3 {
+    font-size: 18px;
+    color: #7950d9;
+    margin: 20px 0 10px;
+}
+
+section p {
+    color: #4f4866;
+    margin-bottom: 12px;
+}
+
+section ul {
+    margin: 15px 0 20px 20px;
+}
+
+section li {
+    margin-bottom: 8px;
+    color: #39324d;
+}
+
+
+#home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: #f8f7fc;
+}
+
+#home h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 10px 0 15px;
+}
+
+#home div:last-child {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    border: 1px solid #ece8f5;
+    text-align: center;
+}
+
+#Why {
+    background: #ffffff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+
 #courses {
-    border: 2px solid red;
     background: #f8f7fc;
     text-align: center;
 }
@@ -100,13 +146,11 @@ button:hover {
 #courses ul {
     list-style: none !important;
     display: grid;
-    font-size: 15px;
-    font-weight: 700;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
-
-    margin-top: 40px;
-    padding: 0px;
+    margin: 40px 0 0;
+    font-size: 15px;
+    font-weight: 700;
 }
 
 .learnButton {
@@ -115,9 +159,34 @@ button:hover {
     border-radius: 14px;
     color: #39324d;
     border: 1px solid #ece8f5;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .learnButton:hover {
     border-color: #7950d9;
     color: #7950d9;
 }
+
+
+footer {
+    border: none !important;
+    background: #252238;
+    color: white;
+    text-align: center;
+    padding: 50px 10%;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer span {
+    color: #b79cff !important;
+}
+
+footer p {
+    color: #c9c3dc;
+    font-size: 14px;
+}
+
